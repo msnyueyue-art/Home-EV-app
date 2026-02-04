@@ -685,7 +685,7 @@
             <!-- 语言切换抽屉 -->
             <div class="drawer" id="languageDrawer">
                 <div class="drawer-header">
-                    <div class="drawer-title">选择语言</div>
+                    <div class="drawer-title" id="languageDrawerTitle">选择语言</div>
                     <div class="drawer-close" id="drawerClose">×</div>
                 </div>
                 <div class="drawer-options">
@@ -698,9 +698,9 @@
             <!-- 隐私协议抽屉 -->
             <div class="privacy-drawer" id="privacyDrawer">
                 <div class="drawer-header">
-                    <div class="drawer-title">隐私协议</div>
+                    <div class="drawer-title" id="privacyDrawerTitle">隐私协议</div>
                 </div>
-                <div class="privacy-content">
+                <div class="privacy-content" id="privacyContent">
                     <h2>1. 信息收集</h2>
                     <p>我们会收集以下类型的信息:</p>
                     <ul>
@@ -781,7 +781,62 @@
                 navDevice: '设备',
                 navMe: '我的',
                 selectLanguage: '选择语言',
-                agreeBtn: '我已同意'
+                agreeBtn: '我已同意',
+                privacyContent: `
+                    <h2>1. 信息收集</h2>
+                    <p>我们会收集以下类型的信息:</p>
+                    <ul>
+                        <li>个人身份信息(如姓名、电话号码、电子邮件地址)</li>
+                        <li>设备信息和充电记录</li>
+                        <li>位置信息(用于查找附近的充电站)</li>
+                        <li>支付信息(仅用于完成交易)</li>
+                    </ul>
+                    <h2>2. 信息使用</h2>
+                    <p>我们使用收集的信息用于:</p>
+                    <ul>
+                        <li>提供充电服务</li>
+                        <li>处理支付和账单</li>
+                        <li>改进我们的服务质量</li>
+                        <li>发送服务通知和更新</li>
+                        <li>确保平台安全</li>
+                    </ul>
+                    <h2>3. 信息保护</h2>
+                    <p>我们采用行业标准的安全措施来保护您的个人信息，包括:</p>
+                    <ul>
+                        <li>数据加密传输</li>
+                        <li>安全的服务器存储</li>
+                        <li>严格的访问控制</li>
+                        <li>定期安全审计</li>
+                    </ul>
+                    <h2>4. 信息共享</h2>
+                    <p>我们不会向第三方出售您的个人信息。仅在以下情况下会共享信息:</p>
+                    <ul>
+                        <li>获得您的明确同意</li>
+                        <li>遵守法律法规要求</li>
+                        <li>与服务提供商(如支付处理商)必要的共享</li>
+                    </ul>
+                    <h2>5. 您的权利</h2>
+                    <p>您有权:</p>
+                    <ul>
+                        <li>访问和更新您的个人信息</li>
+                        <li>删除您的账户和数据</li>
+                        <li>选择退出某些数据收集</li>
+                        <li>导出您的数据</li>
+                    </ul>
+                    <h2>6. Cookie 使用</h2>
+                    <p>我们使用 Cookie 和类似技术来改善用户体验，记住您的偏好设置，分析网站使用情况。</p>
+                    <h2>7. 儿童隐私</h2>
+                    <p>我们的服务不面向 18 岁以下的儿童。我们不会故意收集儿童的个人信息。</p>
+                    <h2>8. 隐私政策更新</h2>
+                    <p>我们可能会不时更新本隐私政策。重大变更时，我们会通过应用通知或电子邮件通知您。</p>
+                    <h2>9. 联系我们</h2>
+                    <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们:</p>
+                    <ul>
+                        <li>电子邮件：privacy@example.com</li>
+                        <li>客服电话：400-XXX-XXXX</li>
+                    </ul>
+                    <p style="margin-top: 30px; color: #8E8E93; font-size: 12px;">最后更新日期：2025年10月29日</p>
+                `
             },
             '繁體中文': {
                 pageTitle: '我的',
@@ -790,7 +845,62 @@
                 navDevice: '設備',
                 navMe: '我的',
                 selectLanguage: '選擇語言',
-                agreeBtn: '我已同意'
+                agreeBtn: '我已同意',
+                privacyContent: `
+                    <h2>1. 信息收集</h2>
+                    <p>我們會收集以下類型的信息:</p>
+                    <ul>
+                        <li>個人身份信息(如姓名、電話號碼、電子郵件地址)</li>
+                        <li>設備信息和充電記錄</li>
+                        <li>位置信息(用於查找附近的充電站)</li>
+                        <li>支付信息(僅用於完成交易)</li>
+                    </ul>
+                    <h2>2. 信息使用</h2>
+                    <p>我們使用收集的信息用於:</p>
+                    <ul>
+                        <li>提供充電服務</li>
+                        <li>處理支付和賬單</li>
+                        <li>改進我們的服務質量</li>
+                        <li>發送服務通知和更新</li>
+                        <li>確保平台安全</li>
+                    </ul>
+                    <h2>3. 信息保護</h2>
+                    <p>我們採用行業標準的安全措施來保護您的個人信息，包括:</p>
+                    <ul>
+                        <li>數據加密傳輸</li>
+                        <li>安全的服務器存儲</li>
+                        <li>嚴格的訪問控制</li>
+                        <li>定期安全審計</li>
+                    </ul>
+                    <h2>4. 信息共享</h2>
+                    <p>我們不會向第三方出售您的個人信息。僅在以下情況下會共享信息:</p>
+                    <ul>
+                        <li>獲得您的明確同意</li>
+                        <li>遵守法律法規要求</li>
+                        <li>與服務提供商(如支付處理商)必要的共享</li>
+                    </ul>
+                    <h2>5. 您的權利</h2>
+                    <p>您有權:</p>
+                    <ul>
+                        <li>訪問和更新您的個人信息</li>
+                        <li>刪除您的賬戶和數據</li>
+                        <li>選擇退出某些數據收集</li>
+                        <li>導出您的數據</li>
+                    </ul>
+                    <h2>6. Cookie 使用</h2>
+                    <p>我們使用 Cookie 和類似技術來改善用戶體驗，記住您的偏好設置，分析網站使用情況。</p>
+                    <h2>7. 兒童隱私</h2>
+                    <p>我們的服務不面向 18 歲以下的兒童。我們不會故意收集兒童的個人信息。</p>
+                    <h2>8. 隱私政策更新</h2>
+                    <p>我們可能會不時更新本隱私政策。重大變更時，我們會通過應用通知或電子郵件通知您。</p>
+                    <h2>9. 聯繫我們</h2>
+                    <p>如果您對本隱私政策有任何疑問或建議，請通過以下方式聯繫我們:</p>
+                    <ul>
+                        <li>電子郵件：privacy@example.com</li>
+                        <li>客服電話：400-XXX-XXXX</li>
+                    </ul>
+                    <p style="margin-top: 30px; color: #8E8E93; font-size: 12px;">最後更新日期：2025年10月29日</p>
+                `
             },
             'English': {
                 pageTitle: 'Me',
@@ -799,7 +909,62 @@
                 navDevice: 'Devices',
                 navMe: 'Me',
                 selectLanguage: 'Select Language',
-                agreeBtn: 'I Agree'
+                agreeBtn: 'I Agree',
+                privacyContent: `
+                    <h2>1. Information Collection</h2>
+                    <p>We collect the following types of information:</p>
+                    <ul>
+                        <li>Personal identification information (such as name, phone number, email address)</li>
+                        <li>Device information and charging records</li>
+                        <li>Location information (used to find nearby charging stations)</li>
+                        <li>Payment information (only used to complete transactions)</li>
+                    </ul>
+                    <h2>2. Information Use</h2>
+                    <p>We use the collected information for:</p>
+                    <ul>
+                        <li>Providing charging services</li>
+                        <li>Processing payments and billing</li>
+                        <li>Improving our service quality</li>
+                        <li>Sending service notifications and updates</li>
+                        <li>Ensuring platform security</li>
+                    </ul>
+                    <h2>3. Information Protection</h2>
+                    <p>We use industry-standard security measures to protect your personal information, including:</p>
+                    <ul>
+                        <li>Data encryption in transit</li>
+                        <li>Secure server storage</li>
+                        <li>Strict access controls</li>
+                        <li>Regular security audits</li>
+                    </ul>
+                    <h2>4. Information Sharing</h2>
+                    <p>We do not sell your personal information to third parties. Information is shared only in the following cases:</p>
+                    <ul>
+                        <li>With your explicit consent</li>
+                        <li>To comply with legal requirements</li>
+                        <li>Necessary sharing with service providers (such as payment processors)</li>
+                    </ul>
+                    <h2>5. Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access and update your personal information</li>
+                        <li>Delete your account and data</li>
+                        <li>Opt out of certain data collection</li>
+                        <li>Export your data</li>
+                    </ul>
+                    <h2>6. Cookie Usage</h2>
+                    <p>We use cookies and similar technologies to improve user experience, remember your preferences, and analyze website usage.</p>
+                    <h2>7. Children's Privacy</h2>
+                    <p>Our services are not intended for children under 18. We do not knowingly collect personal information from children.</p>
+                    <h2>8. Privacy Policy Updates</h2>
+                    <p>We may update this privacy policy from time to time. For significant changes, we will notify you through app notifications or email.</p>
+                    <h2>9. Contact Us</h2>
+                    <p>If you have any questions or suggestions about this privacy policy, please contact us:</p>
+                    <ul>
+                        <li>Email: privacy@example.com</li>
+                        <li>Customer Service: 400-XXX-XXXX</li>
+                    </ul>
+                    <p style="margin-top: 30px; color: #8E8E93; font-size: 12px;">Last Updated: October 29, 2025</p>
+                `
             }
         };
 
@@ -821,8 +986,12 @@
             navLabels[0].textContent = texts.navDevice;
             navLabels[1].textContent = texts.navMe;
 
-            // 更新抽屉标题
-            document.querySelector('.drawer-title').textContent = texts.selectLanguage;
+            // 更新语言选择抽屉标题
+            document.getElementById('languageDrawerTitle').textContent = texts.selectLanguage;
+
+            // 更新隐私政策抽屉标题和内容
+            document.getElementById('privacyDrawerTitle').textContent = texts.privacyPolicy;
+            document.getElementById('privacyContent').innerHTML = texts.privacyContent;
 
             // 更新同意按钮
             document.getElementById('agreeBtn').textContent = texts.agreeBtn;

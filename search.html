@@ -2026,6 +2026,7 @@
             if (gearHint) gearHint.textContent = texts.currentWarning;
 
             // 更新入户电流设置确认弹窗按钮
+            document.getElementById('cancelCurrentSetting').textContent = texts.cancel;
             document.getElementById('confirmCurrentSetting').textContent = texts.confirm;
 
             // 更新调试抽屉
@@ -2070,6 +2071,10 @@
 
             alertTitle.innerHTML = `${texts.currentSettingTitle} <span id="confirmCurrentValue" style="color: #0052CC; font-weight: 600;">${currentValue}</span>A？`;
             alertMessage.textContent = texts.currentSettingMessage;
+
+            // 更新按钮文本
+            document.getElementById('cancelCurrentSetting').textContent = texts.cancel;
+            document.getElementById('confirmCurrentSetting').textContent = texts.confirm;
 
             // 显示确认弹窗
             document.getElementById('overlay').classList.add('active');

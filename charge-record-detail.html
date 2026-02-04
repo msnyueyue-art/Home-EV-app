@@ -619,9 +619,8 @@
         document.getElementById('energyAmount').textContent = `${energy} kWh`;
         document.getElementById('chargeAmount').textContent = `${energy} kWh`;
 
-        // 页面加载时强制设置为英文（覆盖旧的中文设置）
-        localStorage.setItem('preferredLanguage', 'English');
-        const savedLanguage = 'English';
+        // 读取用户保存的语言偏好
+        const savedLanguage = localStorage.getItem('preferredLanguage') || 'English';
         updateLanguage(savedLanguage);
 
         // 菜单栏导航
